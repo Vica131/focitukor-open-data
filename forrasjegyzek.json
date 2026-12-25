@@ -1,0 +1,16 @@
+{
+ "openfootball": {
+  "licenc": "CC0-1.0",
+  "licenc_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "forras": "https://github.com/openfootball/football.json",
+  "attribucio": "OpenFootball / football.json — CC0 1.0 Universal",
+  "sha256": "bb91f0ab3e8359df163bb9ec98549bfed85e200dd4c32f3bd606b5890d932dd2"
+ },
+ "openligadb": {
+  "licenc": "ODbL-1.0",
+  "licenc_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "forras": "https://www.openligadb.de/",
+  "attribucio": "Data from OpenLigaDB (www.openligadb.de), licensed under ODbL 1.0.",
+  "sha256": "c3e5ad96343774ef57c49868c63f0540e834091eafad3bf6682eb8e288d7d0f5"
+ }
+}
