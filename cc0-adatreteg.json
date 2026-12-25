@@ -1,0 +1,7305 @@
+{
+  "licenc": "CC0-1.0",
+  "licenc_url": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "forras": "https://github.com/openfootball/football.json",
+  "attribucio": "OpenFootball / football.json — CC0 1.0 Universal",
+  "tortenet": [
+    {
+      "datum": "2024-08-16",
+      "hazai": "Manchester United FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-08-17",
+      "hazai": "Arsenal FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2024-08-17",
+      "hazai": "Everton FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2024-08-17",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2024-08-17",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-08-17",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-08-17",
+      "hazai": "West Ham United FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2024-08-18",
+      "hazai": "Brentford FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-08-18",
+      "hazai": "Chelsea FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2024-08-19",
+      "hazai": "Leicester City FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-08-24",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2024-08-24",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-08-24",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2024-08-24",
+      "hazai": "Fulham FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-08-24",
+      "hazai": "Manchester City FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2024-08-24",
+      "hazai": "Southampton FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2024-08-24",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        4,
+        0
+      ]
+    },
+    {
+      "datum": "2024-08-25",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-08-25",
+      "hazai": "Liverpool FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2024-08-25",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        6
+      ]
+    },
+    {
+      "datum": "2024-08-31",
+      "hazai": "Arsenal FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-08-31",
+      "hazai": "Brentford FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2024-08-31",
+      "hazai": "Everton FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2024-08-31",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-08-31",
+      "hazai": "Leicester City FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2024-08-31",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-08-31",
+      "hazai": "West Ham United FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2024-09-01",
+      "hazai": "Chelsea FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-01",
+      "hazai": "Manchester United FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2024-09-01",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-14",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-14",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2024-09-14",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2024-09-14",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-09-14",
+      "hazai": "Fulham FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-14",
+      "hazai": "Liverpool FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-14",
+      "hazai": "Manchester City FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-14",
+      "hazai": "Southampton FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2024-09-15",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-15",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2024-09-21",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-21",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2024-09-21",
+      "hazai": "Fulham FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-21",
+      "hazai": "Leicester City FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-21",
+      "hazai": "Liverpool FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2024-09-21",
+      "hazai": "Southampton FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-21",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-21",
+      "hazai": "West Ham United FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2024-09-22",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-09-22",
+      "hazai": "Manchester City FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-09-28",
+      "hazai": "Arsenal FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        4,
+        2
+      ]
+    },
+    {
+      "datum": "2024-09-28",
+      "hazai": "Brentford FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-28",
+      "hazai": "Chelsea FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        4,
+        2
+      ]
+    },
+    {
+      "datum": "2024-09-28",
+      "hazai": "Everton FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-28",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-28",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2024-09-28",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2024-09-29",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-09-29",
+      "hazai": "Manchester United FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2024-09-30",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Southampton FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2024-10-05",
+      "hazai": "Arsenal FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2024-10-05",
+      "hazai": "Brentford FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        5,
+        3
+      ]
+    },
+    {
+      "datum": "2024-10-05",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2024-10-05",
+      "hazai": "Everton FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2024-10-05",
+      "hazai": "Leicester City FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-10-05",
+      "hazai": "Manchester City FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2024-10-05",
+      "hazai": "West Ham United FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2024-10-06",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2024-10-06",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2024-10-06",
+      "hazai": "Chelsea FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-10-19",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2024-10-19",
+      "hazai": "Fulham FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2024-10-19",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2024-10-19",
+      "hazai": "Manchester United FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-10-19",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2024-10-19",
+      "hazai": "Southampton FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2024-10-19",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2024-10-20",
+      "hazai": "Liverpool FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-10-20",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2024-10-21",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-10-25",
+      "hazai": "Leicester City FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2024-10-26",
+      "hazai": "Aston Villa FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-10-26",
+      "hazai": "Brentford FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        4,
+        3
+      ]
+    },
+    {
+      "datum": "2024-10-26",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-10-26",
+      "hazai": "Everton FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-10-26",
+      "hazai": "Manchester City FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-10-27",
+      "hazai": "Arsenal FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-10-27",
+      "hazai": "Chelsea FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-10-27",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-10-27",
+      "hazai": "West Ham United FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-02",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-02",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-02",
+      "hazai": "Liverpool FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-02",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-11-02",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2024-11-02",
+      "hazai": "Southampton FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-11-02",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-11-03",
+      "hazai": "Manchester United FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-03",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-04",
+      "hazai": "Fulham FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-09",
+      "hazai": "Brentford FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2024-11-09",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-09",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2024-11-09",
+      "hazai": "Liverpool FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2024-11-09",
+      "hazai": "West Ham United FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2024-11-09",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2024-11-10",
+      "hazai": "Chelsea FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-10",
+      "hazai": "Manchester United FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2024-11-10",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2024-11-10",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2024-11-23",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2024-11-23",
+      "hazai": "Arsenal FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2024-11-23",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-11-23",
+      "hazai": "Everton FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2024-11-23",
+      "hazai": "Fulham FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        4
+      ]
+    },
+    {
+      "datum": "2024-11-23",
+      "hazai": "Leicester City FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2024-11-23",
+      "hazai": "Manchester City FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        0,
+        4
+      ]
+    },
+    {
+      "datum": "2024-11-24",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-24",
+      "hazai": "Southampton FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2024-11-25",
+      "hazai": "Newcastle United FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2024-11-29",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-30",
+      "hazai": "Brentford FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-30",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-11-30",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-11-30",
+      "hazai": "West Ham United FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        2,
+        5
+      ]
+    },
+    {
+      "datum": "2024-11-30",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        2,
+        4
+      ]
+    },
+    {
+      "datum": "2024-12-01",
+      "hazai": "Chelsea FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-01",
+      "hazai": "Liverpool FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-01",
+      "hazai": "Manchester United FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        4,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-01",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-03",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-03",
+      "hazai": "Leicester City FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-04",
+      "hazai": "Arsenal FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-04",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-04",
+      "hazai": "Everton FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        4,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-04",
+      "hazai": "Manchester City FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-04",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        3,
+        3
+      ]
+    },
+    {
+      "datum": "2024-12-04",
+      "hazai": "Southampton FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        1,
+        5
+      ]
+    },
+    {
+      "datum": "2024-12-05",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-05",
+      "hazai": "Fulham FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-07",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-07",
+      "hazai": "Brentford FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        4,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-07",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-07",
+      "hazai": "Manchester United FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2024-12-08",
+      "hazai": "Fulham FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-08",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-08",
+      "hazai": "Leicester City FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-08",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        3,
+        4
+      ]
+    },
+    {
+      "datum": "2024-12-09",
+      "hazai": "West Ham United FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-14",
+      "hazai": "Arsenal FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-14",
+      "hazai": "Liverpool FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-14",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        4,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-14",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-14",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-15",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2024-12-15",
+      "hazai": "Chelsea FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-15",
+      "hazai": "Manchester City FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-15",
+      "hazai": "Southampton FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        0,
+        5
+      ]
+    },
+    {
+      "datum": "2024-12-16",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-21",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-21",
+      "hazai": "Brentford FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-21",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        5
+      ]
+    },
+    {
+      "datum": "2024-12-21",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        0,
+        4
+      ]
+    },
+    {
+      "datum": "2024-12-21",
+      "hazai": "West Ham United FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-22",
+      "hazai": "Everton FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-22",
+      "hazai": "Fulham FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-22",
+      "hazai": "Leicester City FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2024-12-22",
+      "hazai": "Manchester United FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2024-12-22",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        3,
+        6
+      ]
+    },
+    {
+      "datum": "2024-12-26",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-26",
+      "hazai": "Chelsea FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-26",
+      "hazai": "Liverpool FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-26",
+      "hazai": "Manchester City FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-26",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-26",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-26",
+      "hazai": "Southampton FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-26",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-27",
+      "hazai": "Arsenal FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-27",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-29",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2024-12-29",
+      "hazai": "Everton FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-29",
+      "hazai": "Fulham FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-29",
+      "hazai": "Leicester City FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-29",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-29",
+      "hazai": "West Ham United FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        5
+      ]
+    },
+    {
+      "datum": "2024-12-30",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2024-12-30",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2024-12-30",
+      "hazai": "Manchester United FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-01",
+      "hazai": "Brentford FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2025-01-04",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-01-04",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-04",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-04",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-04",
+      "hazai": "Manchester City FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-04",
+      "hazai": "Southampton FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        0,
+        5
+      ]
+    },
+    {
+      "datum": "2025-01-04",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-05",
+      "hazai": "Fulham FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-05",
+      "hazai": "Liverpool FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-06",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2025-01-14",
+      "hazai": "Brentford FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-14",
+      "hazai": "Chelsea FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-14",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-14",
+      "hazai": "West Ham United FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-15",
+      "hazai": "Arsenal FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-15",
+      "hazai": "Everton FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-15",
+      "hazai": "Leicester City FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-15",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-01-16",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-16",
+      "hazai": "Manchester United FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-18",
+      "hazai": "Arsenal FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-18",
+      "hazai": "Brentford FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-18",
+      "hazai": "Leicester City FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-18",
+      "hazai": "Newcastle United FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        1,
+        4
+      ]
+    },
+    {
+      "datum": "2025-01-18",
+      "hazai": "West Ham United FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-19",
+      "hazai": "Everton FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-19",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        6
+      ]
+    },
+    {
+      "datum": "2025-01-19",
+      "hazai": "Manchester United FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2025-01-19",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-20",
+      "hazai": "Chelsea FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-25",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        5,
+        0
+      ]
+    },
+    {
+      "datum": "2025-01-25",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-25",
+      "hazai": "Liverpool FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-25",
+      "hazai": "Manchester City FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-25",
+      "hazai": "Southampton FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2025-01-25",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-26",
+      "hazai": "Aston Villa FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-26",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-01-26",
+      "hazai": "Fulham FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-01-26",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-01",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-01",
+      "hazai": "Everton FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        4,
+        0
+      ]
+    },
+    {
+      "datum": "2025-02-01",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-01",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-01",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        7,
+        0
+      ]
+    },
+    {
+      "datum": "2025-02-01",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-02-02",
+      "hazai": "Arsenal FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        5,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-02",
+      "hazai": "Brentford FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-02",
+      "hazai": "Manchester United FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-03",
+      "hazai": "Chelsea FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-12",
+      "hazai": "Everton FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-14",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-02-15",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-15",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-15",
+      "hazai": "Fulham FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-15",
+      "hazai": "Leicester City FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-15",
+      "hazai": "Manchester City FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        4,
+        0
+      ]
+    },
+    {
+      "datum": "2025-02-15",
+      "hazai": "Southampton FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2025-02-15",
+      "hazai": "West Ham United FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-16",
+      "hazai": "Liverpool FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-16",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-02-19",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-21",
+      "hazai": "Leicester City FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        0,
+        4
+      ]
+    },
+    {
+      "datum": "2025-02-22",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-22",
+      "hazai": "Arsenal FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-22",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-22",
+      "hazai": "Everton FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-22",
+      "hazai": "Fulham FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-22",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        1,
+        4
+      ]
+    },
+    {
+      "datum": "2025-02-22",
+      "hazai": "Southampton FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        0,
+        4
+      ]
+    },
+    {
+      "datum": "2025-02-23",
+      "hazai": "Manchester City FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-23",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        4,
+        3
+      ]
+    },
+    {
+      "datum": "2025-02-25",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-25",
+      "hazai": "Chelsea FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        4,
+        0
+      ]
+    },
+    {
+      "datum": "2025-02-25",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-25",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-26",
+      "hazai": "Brentford FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-26",
+      "hazai": "Liverpool FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-02-26",
+      "hazai": "Manchester United FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2025-02-26",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-02-26",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-02-27",
+      "hazai": "West Ham United FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-03-08",
+      "hazai": "Brentford FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-03-08",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-03-08",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-03-08",
+      "hazai": "Liverpool FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-03-08",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-03-08",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-03-09",
+      "hazai": "Chelsea FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-03-09",
+      "hazai": "Manchester United FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-03-09",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-03-10",
+      "hazai": "West Ham United FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-03-15",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Brentford FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-03-15",
+      "hazai": "Everton FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-03-15",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        2,
+        4
+      ]
+    },
+    {
+      "datum": "2025-03-15",
+      "hazai": "Manchester City FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-03-15",
+      "hazai": "Southampton FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-03-16",
+      "hazai": "Arsenal FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-03-16",
+      "hazai": "Fulham FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-03-16",
+      "hazai": "Leicester City FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2025-04-01",
+      "hazai": "Arsenal FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-01",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-01",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-02",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-02",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2025-04-02",
+      "hazai": "Liverpool FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-02",
+      "hazai": "Manchester City FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-02",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-02",
+      "hazai": "Southampton FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-03",
+      "hazai": "Chelsea FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-05",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-05",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-05",
+      "hazai": "Everton FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-05",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-05",
+      "hazai": "West Ham United FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-06",
+      "hazai": "Brentford FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-06",
+      "hazai": "Fulham FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-06",
+      "hazai": "Manchester United FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-06",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-07",
+      "hazai": "Leicester City FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2025-04-12",
+      "hazai": "Arsenal FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-12",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-12",
+      "hazai": "Manchester City FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        5,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-12",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-12",
+      "hazai": "Southampton FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2025-04-13",
+      "hazai": "Chelsea FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-13",
+      "hazai": "Liverpool FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-13",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-13",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        4,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-14",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-16",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        5,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-19",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-19",
+      "hazai": "Brentford FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        4,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-19",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-19",
+      "hazai": "Everton FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-19",
+      "hazai": "West Ham United FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-20",
+      "hazai": "Fulham FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-20",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        4
+      ]
+    },
+    {
+      "datum": "2025-04-20",
+      "hazai": "Leicester City FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-20",
+      "hazai": "Manchester United FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-21",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-22",
+      "hazai": "Manchester City FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-23",
+      "hazai": "Arsenal FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-26",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-26",
+      "hazai": "Chelsea FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-26",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-26",
+      "hazai": "Southampton FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-04-26",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-04-27",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-04-27",
+      "hazai": "Liverpool FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        5,
+        1
+      ]
+    },
+    {
+      "datum": "2025-05-01",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-02",
+      "hazai": "Manchester City FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-05-03",
+      "hazai": "Arsenal FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-03",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-05-03",
+      "hazai": "Everton FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-03",
+      "hazai": "Leicester City FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-05-04",
+      "hazai": "Brentford FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        4,
+        3
+      ]
+    },
+    {
+      "datum": "2025-05-04",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-05-04",
+      "hazai": "Chelsea FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-05-04",
+      "hazai": "West Ham United FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-05-05",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-05-10",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-05-10",
+      "hazai": "Fulham FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2025-05-10",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-05-10",
+      "hazai": "Southampton FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-05-10",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-11",
+      "hazai": "Liverpool FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-11",
+      "hazai": "Manchester United FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-11",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-05-11",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-11",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-16",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-05-16",
+      "hazai": "Chelsea FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-05-18",
+      "hazai": "Arsenal FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-05-18",
+      "hazai": "Brentford FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2025-05-18",
+      "hazai": "Everton FC",
+      "vendeg": "Southampton FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-05-18",
+      "hazai": "Leicester City FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-05-18",
+      "hazai": "West Ham United FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-19",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-20",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        4,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-20",
+      "hazai": "Manchester City FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-05-25",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Leicester City FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-05-25",
+      "hazai": "Fulham FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-25",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2025-05-25",
+      "hazai": "Liverpool FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-05-25",
+      "hazai": "Manchester United FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-05-25",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-05-25",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-05-25",
+      "hazai": "Southampton FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-05-25",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        1,
+        4
+      ]
+    },
+    {
+      "datum": "2025-05-25",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-08-15",
+      "hazai": "Liverpool FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        4,
+        2
+      ]
+    },
+    {
+      "datum": "2025-08-16",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-16",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-08-16",
+      "hazai": "Sunderland AFC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-16",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-16",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        4
+      ]
+    },
+    {
+      "datum": "2025-08-17",
+      "hazai": "Chelsea FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-17",
+      "hazai": "Manchester United FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-08-17",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-08-18",
+      "hazai": "Leeds United FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-22",
+      "hazai": "West Ham United FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        1,
+        5
+      ]
+    },
+    {
+      "datum": "2025-08-23",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-23",
+      "hazai": "Arsenal FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        5,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-23",
+      "hazai": "Brentford FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-23",
+      "hazai": "Burnley FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-23",
+      "hazai": "Manchester City FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-08-24",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-08-24",
+      "hazai": "Everton FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-24",
+      "hazai": "Fulham FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-08-25",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2025-08-30",
+      "hazai": "Chelsea FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-30",
+      "hazai": "Leeds United FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-30",
+      "hazai": "Manchester United FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2025-08-30",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-08-30",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-08-30",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2025-08-31",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2025-08-31",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-08-31",
+      "hazai": "Liverpool FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-08-31",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2025-09-13",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-13",
+      "hazai": "Arsenal FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-09-13",
+      "hazai": "Brentford FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-09-13",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-09-13",
+      "hazai": "Everton FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-09-13",
+      "hazai": "Fulham FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-09-13",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-09-13",
+      "hazai": "West Ham United FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2025-09-14",
+      "hazai": "Burnley FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-14",
+      "hazai": "Manchester City FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-09-20",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-09-20",
+      "hazai": "Burnley FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-20",
+      "hazai": "Fulham FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-20",
+      "hazai": "Liverpool FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-20",
+      "hazai": "Manchester United FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-20",
+      "hazai": "West Ham United FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-09-20",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2025-09-21",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-09-21",
+      "hazai": "Arsenal FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-21",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-27",
+      "hazai": "Brentford FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-27",
+      "hazai": "Chelsea FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2025-09-27",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-27",
+      "hazai": "Leeds United FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-09-27",
+      "hazai": "Manchester City FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        5,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-27",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-27",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-28",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-09-28",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-09-29",
+      "hazai": "Everton FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-10-03",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Fulham FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-10-04",
+      "hazai": "Arsenal FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-10-04",
+      "hazai": "Chelsea FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-10-04",
+      "hazai": "Leeds United FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-10-04",
+      "hazai": "Manchester United FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-10-05",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-10-05",
+      "hazai": "Brentford FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-10-05",
+      "hazai": "Everton FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-10-05",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-10-05",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-10-18",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-10-18",
+      "hazai": "Burnley FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-10-18",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        3,
+        3
+      ]
+    },
+    {
+      "datum": "2025-10-18",
+      "hazai": "Fulham FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-10-18",
+      "hazai": "Manchester City FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-10-18",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2025-10-18",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-10-19",
+      "hazai": "Liverpool FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-10-19",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-10-20",
+      "hazai": "West Ham United FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-10-24",
+      "hazai": "Leeds United FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-10-25",
+      "hazai": "Brentford FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2025-10-25",
+      "hazai": "Chelsea FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-10-25",
+      "hazai": "Manchester United FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        4,
+        2
+      ]
+    },
+    {
+      "datum": "2025-10-25",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-10-26",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-10-26",
+      "hazai": "Arsenal FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-10-26",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-10-26",
+      "hazai": "Everton FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2025-10-26",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2025-11-01",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-11-01",
+      "hazai": "Burnley FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-01",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-11-01",
+      "hazai": "Fulham FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-11-01",
+      "hazai": "Liverpool FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-11-01",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-01",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-11-02",
+      "hazai": "Manchester City FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-11-02",
+      "hazai": "West Ham United FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-11-03",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-11-08",
+      "hazai": "Chelsea FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-11-08",
+      "hazai": "Everton FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-11-08",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-08",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-08",
+      "hazai": "West Ham United FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-09",
+      "hazai": "Aston Villa FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        4,
+        0
+      ]
+    },
+    {
+      "datum": "2025-11-09",
+      "hazai": "Brentford FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-11-09",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-11-09",
+      "hazai": "Manchester City FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-11-09",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-11-22",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-22",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-11-22",
+      "hazai": "Burnley FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-22",
+      "hazai": "Fulham FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-11-22",
+      "hazai": "Liverpool FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2025-11-22",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-11-22",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-23",
+      "hazai": "Arsenal FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2025-11-23",
+      "hazai": "Leeds United FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-24",
+      "hazai": "Manchester United FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-11-29",
+      "hazai": "Brentford FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-11-29",
+      "hazai": "Everton FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        4
+      ]
+    },
+    {
+      "datum": "2025-11-29",
+      "hazai": "Manchester City FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-29",
+      "hazai": "Sunderland AFC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-29",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-30",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-11-30",
+      "hazai": "Chelsea FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-11-30",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-30",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-11-30",
+      "hazai": "West Ham United FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-12-02",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Everton FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-02",
+      "hazai": "Fulham FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        4,
+        5
+      ]
+    },
+    {
+      "datum": "2025-12-02",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-12-03",
+      "hazai": "Arsenal FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-03",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        3,
+        4
+      ]
+    },
+    {
+      "datum": "2025-12-03",
+      "hazai": "Burnley FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-03",
+      "hazai": "Leeds United FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-03",
+      "hazai": "Liverpool FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-03",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-04",
+      "hazai": "Manchester United FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-06",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-06",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-06",
+      "hazai": "Everton FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-06",
+      "hazai": "Leeds United FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        3,
+        3
+      ]
+    },
+    {
+      "datum": "2025-12-06",
+      "hazai": "Manchester City FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-06",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-06",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-07",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-07",
+      "hazai": "Fulham FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-12-08",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        4
+      ]
+    },
+    {
+      "datum": "2025-12-13",
+      "hazai": "Arsenal FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-13",
+      "hazai": "Burnley FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2025-12-13",
+      "hazai": "Chelsea FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-13",
+      "hazai": "Liverpool FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-14",
+      "hazai": "Brentford FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-14",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2025-12-14",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-14",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-14",
+      "hazai": "West Ham United FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2025-12-15",
+      "hazai": "Manchester United FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        4,
+        4
+      ]
+    },
+    {
+      "datum": "2025-12-20",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Burnley FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-20",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-20",
+      "hazai": "Everton FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-20",
+      "hazai": "Leeds United FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-20",
+      "hazai": "Manchester City FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-20",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-12-20",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-12-20",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-12-21",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-22",
+      "hazai": "Fulham FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-26",
+      "hazai": "Manchester United FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-27",
+      "hazai": "Arsenal FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-27",
+      "hazai": "Brentford FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-27",
+      "hazai": "Burnley FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2025-12-27",
+      "hazai": "Chelsea FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-12-27",
+      "hazai": "Liverpool FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-27",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2025-12-27",
+      "hazai": "West Ham United FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-28",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-28",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-30",
+      "hazai": "Arsenal FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-30",
+      "hazai": "Burnley FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2025-12-30",
+      "hazai": "Chelsea FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2025-12-30",
+      "hazai": "Manchester United FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2025-12-30",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2025-12-30",
+      "hazai": "West Ham United FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-01-01",
+      "hazai": "Brentford FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-01",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-01",
+      "hazai": "Liverpool FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-01",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-03",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2026-01-03",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-03",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-03",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-04",
+      "hazai": "Everton FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        4
+      ]
+    },
+    {
+      "datum": "2026-01-04",
+      "hazai": "Fulham FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-01-04",
+      "hazai": "Leeds United FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-04",
+      "hazai": "Manchester City FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-04",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-04",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-06",
+      "hazai": "West Ham United FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-01-07",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2026-01-07",
+      "hazai": "Brentford FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-07",
+      "hazai": "Burnley FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-01-07",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-07",
+      "hazai": "Everton FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-07",
+      "hazai": "Fulham FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-07",
+      "hazai": "Manchester City FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-07",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        4,
+        3
+      ]
+    },
+    {
+      "datum": "2026-01-08",
+      "hazai": "Arsenal FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-17",
+      "hazai": "Chelsea FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-17",
+      "hazai": "Leeds United FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-17",
+      "hazai": "Liverpool FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-17",
+      "hazai": "Manchester United FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-17",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-17",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-17",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-01-18",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-18",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-19",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-24",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2026-01-24",
+      "hazai": "Burnley FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-01-24",
+      "hazai": "Fulham FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-24",
+      "hazai": "Manchester City FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-01-24",
+      "hazai": "West Ham United FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-25",
+      "hazai": "Arsenal FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2026-01-25",
+      "hazai": "Brentford FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2026-01-25",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2026-01-25",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2026-01-26",
+      "hazai": "Everton FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-31",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-31",
+      "hazai": "Chelsea FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2026-01-31",
+      "hazai": "Leeds United FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        4
+      ]
+    },
+    {
+      "datum": "2026-01-31",
+      "hazai": "Liverpool FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2026-01-31",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2026-02-01",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-01",
+      "hazai": "Manchester United FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2026-02-01",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-01",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-02-02",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-02-06",
+      "hazai": "Leeds United FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-07",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-07",
+      "hazai": "Arsenal FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-02-07",
+      "hazai": "Burnley FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2026-02-07",
+      "hazai": "Fulham FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-02-07",
+      "hazai": "Manchester United FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-02-07",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2026-02-07",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2026-02-08",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-08",
+      "hazai": "Liverpool FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-02-10",
+      "hazai": "Chelsea FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-02-10",
+      "hazai": "Everton FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-02-10",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-02-10",
+      "hazai": "West Ham United FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-11",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2026-02-11",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2026-02-11",
+      "hazai": "Manchester City FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-02-11",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-02-11",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-12",
+      "hazai": "Brentford FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-18",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-02-21",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-21",
+      "hazai": "Brentford FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2026-02-21",
+      "hazai": "Chelsea FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-21",
+      "hazai": "Manchester City FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-21",
+      "hazai": "West Ham United FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-02-22",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2026-02-22",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-22",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2026-02-22",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        4
+      ]
+    },
+    {
+      "datum": "2026-02-23",
+      "hazai": "Everton FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-27",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-02-28",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-28",
+      "hazai": "Burnley FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        3,
+        4
+      ]
+    },
+    {
+      "datum": "2026-02-28",
+      "hazai": "Leeds United FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-02-28",
+      "hazai": "Liverpool FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        5,
+        2
+      ]
+    },
+    {
+      "datum": "2026-02-28",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2026-03-01",
+      "hazai": "Arsenal FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-01",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-01",
+      "hazai": "Fulham FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-01",
+      "hazai": "Manchester United FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-03",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Brentford FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-03-03",
+      "hazai": "Everton FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-03-03",
+      "hazai": "Leeds United FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-03",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-04",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        1,
+        4
+      ]
+    },
+    {
+      "datum": "2026-03-04",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-04",
+      "hazai": "Fulham FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-04",
+      "hazai": "Manchester City FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-03-04",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-05",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2026-03-14",
+      "hazai": "Arsenal FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-03-14",
+      "hazai": "Burnley FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-03-14",
+      "hazai": "Chelsea FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-14",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-14",
+      "hazai": "West Ham United FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-15",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-03-15",
+      "hazai": "Liverpool FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-15",
+      "hazai": "Manchester United FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-15",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-03-16",
+      "hazai": "Brentford FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-03-20",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-03-21",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-21",
+      "hazai": "Everton FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-03-21",
+      "hazai": "Fulham FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2026-03-21",
+      "hazai": "Leeds United FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-03-22",
+      "hazai": "Aston Villa FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-03-22",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-03-22",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2026-04-10",
+      "hazai": "West Ham United FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        4,
+        0
+      ]
+    },
+    {
+      "datum": "2026-04-11",
+      "hazai": "Arsenal FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-04-11",
+      "hazai": "Brentford FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-04-11",
+      "hazai": "Burnley FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2026-04-11",
+      "hazai": "Liverpool FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-04-12",
+      "hazai": "Chelsea FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2026-04-12",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-04-12",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-04-12",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2026-04-13",
+      "hazai": "Manchester United FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-04-18",
+      "hazai": "Brentford FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-04-18",
+      "hazai": "Chelsea FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-04-18",
+      "hazai": "Leeds United FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-04-18",
+      "hazai": "Newcastle United FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-04-18",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-04-19",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        4,
+        3
+      ]
+    },
+    {
+      "datum": "2026-04-19",
+      "hazai": "Everton FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-04-19",
+      "hazai": "Manchester City FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-04-19",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2026-04-20",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-04-21",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-04-22",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-04-22",
+      "hazai": "Burnley FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-04-24",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        0,
+        5
+      ]
+    },
+    {
+      "datum": "2026-04-25",
+      "hazai": "Arsenal FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2026-04-25",
+      "hazai": "Fulham FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2026-04-25",
+      "hazai": "Liverpool FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2026-04-25",
+      "hazai": "West Ham United FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-04-25",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-04-27",
+      "hazai": "Manchester United FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-01",
+      "hazai": "Leeds United FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-02",
+      "hazai": "Arsenal FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-05-02",
+      "hazai": "Brentford FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-05-02",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-02",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-03",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-05-03",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-05-03",
+      "hazai": "Manchester United FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2026-05-04",
+      "hazai": "Chelsea FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2026-05-04",
+      "hazai": "Everton FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        3,
+        3
+      ]
+    },
+    {
+      "datum": "2026-05-09",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-05-09",
+      "hazai": "Fulham FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-09",
+      "hazai": "Liverpool FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-09",
+      "hazai": "Manchester City FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-05-09",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-05-10",
+      "hazai": "Burnley FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-05-10",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-05-10",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-10",
+      "hazai": "West Ham United FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-11",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-13",
+      "hazai": "Manchester City FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-05-15",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        4,
+        2
+      ]
+    },
+    {
+      "datum": "2026-05-17",
+      "hazai": "Brentford FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-05-17",
+      "hazai": "Everton FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        1,
+        3
+      ]
+    },
+    {
+      "datum": "2026-05-17",
+      "hazai": "Leeds United FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2026-05-17",
+      "hazai": "Manchester United FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        3,
+        2
+      ]
+    },
+    {
+      "datum": "2026-05-17",
+      "hazai": "Newcastle United FC",
+      "vendeg": "West Ham United FC",
+      "ft": [
+        3,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-17",
+      "hazai": "Wolverhampton Wanderers FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-18",
+      "hazai": "Arsenal FC",
+      "vendeg": "Burnley FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2026-05-19",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-19",
+      "hazai": "Chelsea FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-24",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        0,
+        3
+      ]
+    },
+    {
+      "datum": "2026-05-24",
+      "hazai": "Burnley FC",
+      "vendeg": "Wolverhampton Wanderers FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-24",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-05-24",
+      "hazai": "Fulham FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-05-24",
+      "hazai": "Liverpool FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-24",
+      "hazai": "Manchester City FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-05-24",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-24",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-05-24",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2026-05-24",
+      "hazai": "West Ham United FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        3,
+        0
+      ]
+    }
+  ],
+  "mag2026": [
+    {
+      "datum": "2026-08-21",
+      "hazai": "Arsenal FC",
+      "vendeg": "Coventry City FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-08-22",
+      "hazai": "Hull City AFC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-08-22",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-08-22",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-08-22",
+      "hazai": "Everton FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        2,
+        0
+      ]
+    },
+    {
+      "datum": "2026-08-22",
+      "hazai": "Brentford FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-08-23",
+      "hazai": "Manchester City FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-08-23",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        4,
+        0
+      ]
+    },
+    {
+      "datum": "2026-08-23",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-08-24",
+      "hazai": "Fulham FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2026-08-28",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        1,
+        4
+      ]
+    },
+    {
+      "datum": "2026-08-29",
+      "hazai": "Liverpool FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-08-29",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Everton FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-08-29",
+      "hazai": "Coventry City FC",
+      "vendeg": "Hull City AFC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-08-29",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2026-08-30",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2026-08-30",
+      "hazai": "Chelsea FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        4,
+        3
+      ]
+    },
+    {
+      "datum": "2026-08-30",
+      "hazai": "Leeds United FC",
+      "vendeg": "Brentford FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-08-30",
+      "hazai": "Manchester United FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        5,
+        2
+      ]
+    },
+    {
+      "datum": "2026-08-31",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-09-04",
+      "hazai": "Ipswich Town FC",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2026-09-05",
+      "hazai": "Newcastle United FC",
+      "vendeg": "AFC Bournemouth",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-09-05",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Tottenham Hotspur FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-09-05",
+      "hazai": "Manchester City FC",
+      "vendeg": "Coventry City FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2026-09-05",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Leeds United FC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-09-05",
+      "hazai": "Brentford FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        1,
+        1
+      ]
+    },
+    {
+      "datum": "2026-09-05",
+      "hazai": "Fulham FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2026-09-05",
+      "hazai": "Hull City AFC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-09-06",
+      "hazai": "Everton FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-09-06",
+      "hazai": "Arsenal FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-09-12",
+      "hazai": "Crystal Palace FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2026-09-12",
+      "hazai": "Liverpool FC",
+      "vendeg": "Fulham FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-09-12",
+      "hazai": "Aston Villa FC",
+      "vendeg": "Nottingham Forest FC",
+      "ft": [
+        1,
+        2
+      ]
+    },
+    {
+      "datum": "2026-09-12",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Brentford FC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-09-12",
+      "hazai": "Chelsea FC",
+      "vendeg": "Hull City AFC",
+      "ft": [
+        2,
+        2
+      ]
+    },
+    {
+      "datum": "2026-09-12",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Everton FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-09-12",
+      "hazai": "Sunderland AFC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        0,
+        2
+      ]
+    },
+    {
+      "datum": "2026-09-13",
+      "hazai": "Coventry City FC",
+      "vendeg": "Brighton & Hove Albion FC",
+      "ft": [
+        0,
+        5
+      ]
+    },
+    {
+      "datum": "2026-09-13",
+      "hazai": "Manchester United FC",
+      "vendeg": "Manchester City FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-09-14",
+      "hazai": "Leeds United FC",
+      "vendeg": "Newcastle United FC",
+      "ft": [
+        4,
+        1
+      ]
+    },
+    {
+      "datum": "2026-09-18",
+      "hazai": "Brentford FC",
+      "vendeg": "Chelsea FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-09-19",
+      "hazai": "Tottenham Hotspur FC",
+      "vendeg": "Aston Villa FC",
+      "ft": [
+        2,
+        3
+      ]
+    },
+    {
+      "datum": "2026-09-19",
+      "hazai": "Everton FC",
+      "vendeg": "Ipswich Town FC",
+      "ft": [
+        1,
+        0
+      ]
+    },
+    {
+      "datum": "2026-09-19",
+      "hazai": "Brighton & Hove Albion FC",
+      "vendeg": "Arsenal FC",
+      "ft": [
+        3,
+        0
+      ]
+    },
+    {
+      "datum": "2026-09-19",
+      "hazai": "Newcastle United FC",
+      "vendeg": "Hull City AFC",
+      "ft": [
+        2,
+        1
+      ]
+    },
+    {
+      "datum": "2026-09-19",
+      "hazai": "Nottingham Forest FC",
+      "vendeg": "Coventry City FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-09-20",
+      "hazai": "AFC Bournemouth",
+      "vendeg": "Liverpool FC",
+      "ft": [
+        0,
+        1
+      ]
+    },
+    {
+      "datum": "2026-09-20",
+      "hazai": "Leeds United FC",
+      "vendeg": "Crystal Palace FC",
+      "ft": [
+        0,
+        0
+      ]
+    },
+    {
+      "datum": "2026-09-20",
+      "hazai": "Manchester City FC",
+      "vendeg": "Sunderland AFC",
+      "ft": [
+        5,
+        3
+      ]
+    },
+    {
+      "datum": "2026-09-20",
+      "hazai": "Fulham FC",
+      "vendeg": "Manchester United FC",
+      "ft": [
+        1,
+        1
+      ]
+    }
+  ],
+  "eredeti_forrasok": [
+    "https://github.com/openfootball/football.json/blob/master/2024-25/en.1.json",
+    "https://github.com/openfootball/football.json/blob/master/2025-26/en.1.json",
+    "https://github.com/openfootball/football.json/blob/master/2026-27/en.1.json"
+  ]
+}
