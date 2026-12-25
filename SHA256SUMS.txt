@@ -1,0 +1,2 @@
+eb49942ce4fb23175bbf4b567a8a1bfde7cdc030d5b8dd97bdbade7924e62218  odbl-teljes-adatbazis.json
+8d6119e7673e4104d4ab6c2a1bf361b1d94d6f4d3eb0703049b8fbded0d4bc29  odbl-kiegeszites-2026-27.json
